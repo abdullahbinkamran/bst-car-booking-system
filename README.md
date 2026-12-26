@@ -59,3 +59,8 @@ src/
 
 **Abdullah Bin Kamran**
 [GitHub](https://github.com/abdullahbinkamran)
+
+
+## Authors
+
+Built by [Abdullah Bin Kamran](https://github.com/abdullahbinkamran) and [Ahmad Mustafa Kiani](https://www.linkedin.com/in/ahmad-mustafa-kiani-8428bb38a/).
